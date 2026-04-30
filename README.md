@@ -10,9 +10,10 @@ Each problem lives in its own folder named after the problem number and title. E
 
 ## Problems
 
-| # | Title | Difficulty | Runtime | Memory |
-|---|-------|------------|---------|--------|
-| 380 | [Insert Delete GetRandom O(1)](380._Insert_Delete_GetRandom_O1/RandomizedSet.cs) | Medium | 11 ms (beats 93.02%) | 126.68 MB (beats 30.23%) |
+| # | Title | Difficulty |
+|---|-------|------------|
+| 55 | [Jump Game](55-jump-game/Solution_v2.cs) | Medium |
+| 380 | [Insert Delete GetRandom O(1)](380._Insert_Delete_GetRandom_O1/RandomizedSet.cs) | Medium |
 
 ## Running
 
